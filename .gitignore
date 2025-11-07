@@ -1,0 +1,46 @@
+# --- File Rahasia (Paling Penting) ---
+# Jangan pernah bagikan kunci API atau konfigurasi lokal Anda!
+.env
+.env.*
+
+# --- Virtual Environments ---
+# Folder environment Python, bisa 'venv', 'env', '.venv', dll.
+venv/
+env/
+.venv/
+*/venv/
+*/env/
+*/.venv/
+
+# --- Python & Cache ---
+# File cache Python yang dibuat secara otomatis
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- IDE & Editor ---
+# Folder konfigurasi spesifik editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Sistem Operasi ---
+# File metadata macOS
+.DS_Store
+# File metadata Windows
+Thumbs.db
+
+# --- Artefak Testing ---
+.pytest_cache/
+htmlcov/
+.coverage
+
+# --- Distribusi & Build ---
+build/
+dist/
+*.egg-info/
+
+test
+tests/

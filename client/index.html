@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MTF Signal Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📈 MTF Signal Analyzer</h1>
+            <p class="subtitle">Multi-Timeframe Analysis (4H/1H/15M) | Non-Blocking FastAPI Service</p>
+        </header>
+
+        <div class="controls-area">
+            <div class="summary-box">
+                <p>Pairs Processed: <span id="pairCount" class="detail-value">0</span></p>
+                <p>Valid Signals: <span id="validSignalCount" class="signal-count detail-value">0</span></p>
+                <p>Active Trigger: <span id="activeTrigger" class="detail-value">N/A</span></p>
+                <p>Last Scan Time: <span id="scanTime" class="detail-value">N/A</span></p>
+            </div>
+
+            <div class="controls-box"> 
+                <div class="controls">
+                    <select id="triggerSelect">
+                        <option value="RSI">RSI (Default)</option>
+                        <option value="MACD">MACD</option>
+                        <option value="STOCHASTIC">STOCHASTIC</option>
+                    </select>
+                    <button id="scanButton">Run Scan</button>
+                    <span id="loadingMessage" class="loading">Processing...</span>
+                </div>
+            </div>
+        </div>
+
+        <table id="signalTable">
+            <thead>
+                <tr>
+                    <th>NO</th>
+                    <th>SYMBOL</th>
+                    <th>SIGNAL</th>
+                    <th>PRICE</th>
+                    <th>ENTRY ZONE</th>
+                    <th>SL</th>
+                    <th>TP</th>
+                    <th>INFO</th>
+                    <th>ACTION</th>
+                </tr>
+            </thead>
+            <tbody>
+                </tbody>
+        </table>
+        
+        <div id="aiModal" class="modal">
+            <div class="modal-content">
+                <span class="close-btn">&times;</span>
+                <h3>AI Narrative Analysis</h3>
+                <p id="aiNarrativeContent"></p>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

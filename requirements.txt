@@ -1,0 +1,24 @@
+# --- Core Server & Framework ---
+fastapi
+uvicorn[standard]
+
+# --- Pemrosesan Data & Indikator ---
+pandas
+numpy
+pandas-ta
+
+# --- Klien HTTP Asinkron (Untuk Binance API) ---
+httpx
+
+# --- Analisis AI (Gemini & ChatGPT) ---
+google-generativeai
+openai
+
+# --- Konfigurasi & Keamanan (.env) ---
+python-dotenv
+
+# --- Validasi Data (Schemas) ---
+pydantic
+
+# --- Konfigurasi & Keamanan (.env) ---
+pydantic-settings
